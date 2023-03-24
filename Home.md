@@ -10,7 +10,8 @@
 > - `tsock.c` correspond au code "principal" appelé par la commande `./tsock [paramètres]`.
 > - `modesFunctions.c` correspond au code des fonctions décrivant le code spécifique à chaque mode (émetteur, récepteur, boîte aux lettres).
 > - `usefulFunctions.c` correspond à des fonctions dites "utiles" appelées régulièrement et non spécifiques à une classe ou un mode.
-Enfin 3 classes se trouvent dans 3 fichiers `nomClass.c` :
+
+> Enfin 3 classes se trouvent dans 3 fichiers `nomClass.c` :
 > - `PDUClass.c` correspond à une classe en "POO" pour gérer les PDU.
 > - `balClass.c` correspond à une classe en "POO" pour gérer les boîtes aux lettres.
 > - `SocketManagerClass.c` correspond à une classe en "POO" pour gérer les sockets.
