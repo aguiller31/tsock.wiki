@@ -1,3 +1,4 @@
+# Documentation de la classe BALClass
 ## Liste des membres de la structure BALClass
 
 La structure BALClass définit une classe qui permet de gérer les boîtes aux lettres (BAL). Elle possède les membres suivants :
